@@ -1,0 +1,134 @@
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartCam Systems | Inicio</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background: #f8f9fa; }
+        header {
+            background: linear-gradient(135deg, #0a2540, #1e3a5f);
+            color: white;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+        }
+        .top-bar {
+            padding: 15px 20px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+        .logo { display: flex; align-items: center; gap: 12px; }
+        .logo img { height: 65px; }
+        .search-bar {
+            flex: 1;
+            max-width: 500px;
+            position: relative;
+        }
+        .search-bar input {
+            width: 100%;
+            padding: 12px 20px;
+            border: none;
+            border-radius: 50px;
+            font-size: 1rem;
+        }
+        .search-bar button {
+            position: absolute;
+            right: 5px;
+            top: 5px;
+            bottom: 5px;
+            background: #00b4d8;
+            color: white;
+            border: none;
+            border-radius: 50px;
+            padding: 0 25px;
+            cursor: pointer;
+        }
+        .nav-menu {
+            display: flex;
+            gap: 25px;
+            list-style: none;
+        }
+        .nav-menu a { color: white; text-decoration: none; font-weight: 500; }
+        .nav-menu a:hover { color: #00d4ff; }
+
+        .hero {
+            background: linear-gradient(rgba(10,37,64,0.8), rgba(10,37,64,0.8)), url('https://images.unsplash.com/photo-1558618047-3c8c76c8f9a8?w=1600') center/cover;
+            height: 90vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-align: center;
+        }
+        .hero h1 { font-size: 3.8rem; margin-bottom: 20px; }
+        footer {
+            background: #0a2540;
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="top-bar">
+            <div class="logo">
+                <img src="logo.png" alt="SmartCam Systems">
+                <div>
+                    <h2>SmartCam</h2>
+                    <p style="font-size:0.9rem;">Systems</p>
+                </div>
+            </div>
+
+            <div class="search-bar">
+                <input type="text" id="searchInput" placeholder="Buscar en el sitio...">
+                <button onclick="buscar()">🔍</button>
+            </div>
+
+            <ul class="nav-menu">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="mision-vision.html">Misión y Visión</a></li>
+                <li><a href="servicios.html">Productos y Servicios</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </div>
+    </header>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartCam Systems | Contacto</title>
+    <style>
+        .contact-card {
+            max-width: 700px;
+            margin: 60px auto;
+            background: white;
+            padding: 50px;
+            border-radius: 20px;
+            box-shadow: 0 15px 40px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <div class="contact-card">
+        <h1>Contáctanos</h1>
+        <p style="font-size:1.3rem; margin:30px 0;">
+            <strong>SmartCam Systems</strong><br><br>
+            CONALEP 236 - Matutino<br><br>
+            📞 Teléfono: (55) 1234-5678<br>
+            ✉️ Email: smartcamsystems@gmail.com
+        </p>
+        <a href="mailto:smartcamsystems@gmail.com" 
+           style="background:#00b4d8; color:white; padding:18px 50px; border-radius:50px; text-decoration:none; font-size:1.2rem;">
+            Enviar Mensaje
+        </a>
+    </div>
+</body>
+</html>
